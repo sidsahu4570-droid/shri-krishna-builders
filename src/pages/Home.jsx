@@ -148,15 +148,15 @@ export default function Home({ onOpenVisitModal }) {
             {/* Mobile-only logo indicator inside flow */}
             <div className="mobile-hero-logo-wrapper">
               <Building className="mobile-hero-logo-icon" />
-              <span className="mobile-hero-logo-text">SHRI KRISHNA</span>
-              <span className="mobile-hero-logo-sub">BUILDERS & DEVELOPERS</span>
+              <span className="mobile-hero-logo-text">AARDHYA</span>
+              <span className="mobile-hero-logo-sub">CONSTRUCTION & DEVELOPERS</span>
             </div>
             <span className="subtitle-premium hero-reveal">Indore's Architectural Landmarks</span>
             <h1 className="hero-heading hero-reveal">
               Crafting Premium Living Spaces in Indore
             </h1>
             <p className="hero-subheading hero-reveal">
-              Shri Krishna Builder's & Developers creates luxurious villas, premium bungalows, residential projects and investment opportunities that redefine modern living.
+              Aardhya Construction and developers creates luxurious villas, premium bungalows, residential projects and investment opportunities that redefine modern living.
             </p>
             
             {/* Glassmorphic Search Bar widget */}
@@ -268,7 +268,7 @@ export default function Home({ onOpenVisitModal }) {
             <span className="subtitle-premium">Legacy of Elegance</span>
             <h2 className="title-luxury">Building Trust. Creating Landmarks.</h2>
             <p style={{ marginBottom: '1.5rem', lineHeight: '1.8' }}>
-              For over a decade and a half, Shri Krishna Builder's & Developers has stood at the absolute forefront of Indore's luxury real estate development. We do not just lay bricks; we design landmarks that reflect status, elegance, and architectural innovation.
+              For over a decade and a half, Aardhya Construction and developers has stood at the absolute forefront of Indore's luxury real estate development. We do not just lay bricks; we design landmarks that reflect status, elegance, and architectural innovation.
             </p>
             <p style={{ marginBottom: '2rem', lineHeight: '1.8' }}>
               We specialize in custom architectural designs, earthquake-resistant high-rise residences, fully integrated smart townships, and luxury villas. Every home we create represents a perfect fusion of aesthetics and durable engineering.
@@ -298,7 +298,7 @@ export default function Home({ onOpenVisitModal }) {
           <div className="reveal-on-scroll">
             <img 
               src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=800&q=80" 
-              alt="Shri Krishna Builders Founder CEO" 
+              alt="Aardhya Construction and developers Founder CEO" 
               className="founder-profile-img"
             />
           </div>
@@ -356,7 +356,7 @@ export default function Home({ onOpenVisitModal }) {
             <span className="subtitle-premium">Exclusive Landmarks</span>
             <h2 className="title-luxury title-luxury-center" style={{ color: 'var(--color-white)' }}>Our Featured Projects</h2>
             <p style={{ maxWidth: '600px', margin: '0 auto' }}>
-              Explore Shri Krishna Builder's primary residential and commercial developments shaping Indore's skyline.
+              Explore Aardhya Construction and developers' primary residential and commercial developments shaping Indore's skyline.
             </p>
           </div>
 

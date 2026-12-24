@@ -90,7 +90,7 @@ export default function SingleBlog() {
           </div>
           <div className="author-bio-details">
             <h4>{post.author}</h4>
-            <p>Senior Advisory Board Specialist at Shri Krishna Builder's & Developers. Shaping Indore's luxury real estate portfolios and structural safety standards.</p>
+            <p>Senior Advisory Board Specialist at Aardhya Construction and developers. Shaping Indore's luxury real estate portfolios and structural safety standards.</p>
           </div>
         </div>
 

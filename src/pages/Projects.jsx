@@ -29,7 +29,7 @@ export default function Projects() {
         <div className="projects-banner-overlay"></div>
         <div className="container banner-text-centered">
           <span className="subtitle-premium">OUR PORTFOLIO</span>
-          <h1>Shri Krishna Landmarks</h1>
+          <h1>Aardhya Landmarks</h1>
           <p>Explore our signature residential townships, premium gated duplexes, and RERA approved plot developments in Indore.</p>
         </div>
       </section>

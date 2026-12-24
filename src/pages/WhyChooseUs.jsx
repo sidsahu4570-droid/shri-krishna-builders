@@ -9,7 +9,7 @@ export default function WhyChooseUs() {
       <section className="why-choose-banner-header">
         <div className="banner-overlay"></div>
         <div className="container banner-text-centered">
-          <span className="subtitle-premium">THE SHRI KRISHNA PROMISE</span>
+          <span className="subtitle-premium">THE AARDHYA PROMISE</span>
           <h1>Why Choose Us</h1>
           <p>Discover the core philosophies, engineering audits, and client relationships that justify our status as Indore's trusted luxury developer.</p>
         </div>
@@ -22,7 +22,7 @@ export default function WhyChooseUs() {
             <span className="subtitle-premium">OUR ARCHITECTURAL ETHOS</span>
             <h2 className="title-luxury">Handcrafted Homes Built For Generations</h2>
             <p style={{ marginBottom: '1.5rem', lineHeight: '1.8' }}>
-              At Shri Krishna Builder's & Developers, we do not follow standard build templates. Every layout is crafted individually in collaboration with India's leading landscape architects and Vaastu scholars. We construct spaces that let you live in perfect harmony with natural light, cross-ventilation, and modern aesthetics.
+              At Aardhya Construction and developers, we do not follow standard build templates. Every layout is crafted individually in collaboration with India's leading landscape architects and Vaastu scholars. We construct spaces that let you live in perfect harmony with natural light, cross-ventilation, and modern aesthetics.
             </p>
             <p style={{ marginBottom: '2rem', lineHeight: '1.8' }}>
               Our engineering audits are conducted by independent third-party laboratories. From mapping the steel depth to checking the concrete pour density, we document every layer to ensure absolute compliance with national seismic safety norms.

@@ -32,7 +32,7 @@ export default function About() {
   }, { scope: containerRef });
 
   const timelineEvents = [
-    { year: '2011', title: 'The Foundation', desc: 'Shri Krishna Builders was founded in Indore with a vision to build luxury duplex homes.' },
+    { year: '2011', title: 'The Foundation', desc: 'Aardhya Construction and developers was founded in Indore with a vision to build luxury duplex homes.' },
     { year: '2015', title: 'First Mega Bungalow', desc: 'Successfully delivered a premium row housing complex of 35 luxury bungalows in Bypass corridor.' },
     { year: '2018', title: 'Heights & Penthouses', desc: 'Inaugurated Krishna Heights in Vijay Nagar, marking our entry into premium residential high-rises.' },
     { year: '2021', title: 'Integrated Smart Township', desc: 'Launched Kanak Smart City near Aurobindo Hospital, spanning 50+ acres of premium plots.' },
@@ -47,7 +47,7 @@ export default function About() {
         <div className="about-banner-overlay"></div>
         <div className="container banner-text-centered">
           <span className="subtitle-premium about-fade-up">ABOUT THE DEVELOPER</span>
-          <h1 className="about-fade-up">Shri Krishna Builder's & Developers</h1>
+          <h1 className="about-fade-up">Aardhya Construction and developers</h1>
           <p className="about-fade-up">Building Trust. Creating Landmarks since 2011 in Indore, Madhya Pradesh.</p>
         </div>
       </section>
@@ -59,7 +59,7 @@ export default function About() {
             <span className="subtitle-premium">OUR STORY</span>
             <h2 className="title-luxury">A Legacy of High-End Architecture</h2>
             <p style={{ marginBottom: '1rem' }}>
-              Shri Krishna Builder's & Developers was established with a singular mission: to provide the people of Indore with premium, modern homes that do not compromise on construction safety or architectural elegance. Over the last 15 years, we have grown from building bespoke duplex houses to developing massive gated townships and commercial complexes.
+              Aardhya Construction and developers was established with a singular mission: to provide the people of Indore with premium, modern homes that do not compromise on construction safety or architectural elegance. Over the last 15 years, we have grown from building bespoke duplex houses to developing massive gated townships and commercial complexes.
             </p>
             <p style={{ marginBottom: '1.5rem' }}>
               Our projects, located in key strategic expansion zones of Indore like MR-12 Road, Vijay Nagar, and Super Corridor, represent safe investments. We adhere strictly to RERA guidelines and utilize the highest quality engineering resources.
@@ -156,7 +156,7 @@ export default function About() {
         <div className="container grid-2" style={{ alignItems: 'center' }}>
           <div className="why-text-box">
             <span className="subtitle-premium">Uncompromising Details</span>
-            <h2 className="title-luxury">Why Shri Krishna Builders?</h2>
+            <h2 className="title-luxury">Why Aardhya Construction and developers?</h2>
             <p style={{ marginBottom: '2rem' }}>
               We build luxury that lasts. Our properties are crafted with attention to architectural details, green space ratios, and client investment goals.
             </p>

@@ -261,7 +261,7 @@ export default function Contact() {
                 <circle r="15" fill="var(--color-secondary)" opacity="0.4" />
                 <circle r="7" fill="var(--color-primary)" />
                 <rect x="-100" y="-55" width="200" height="35" fill="var(--color-dark)" rx="4" />
-                <text x="0" y="-33" fill="#fff" fontSize="10" textAnchor="middle" fontWeight="500">SHRI KRISHNA HEAD OFFICE</text>
+                <text x="0" y="-33" fill="#fff" fontSize="10" textAnchor="middle" fontWeight="500">AARDHYA HEAD OFFICE</text>
               </g>
 
               {/* Major Landmarks labels */}

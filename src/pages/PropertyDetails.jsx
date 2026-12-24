@@ -348,7 +348,7 @@ export default function PropertyDetails() {
             <div className="property-specs-summary-grid">
               <div className="summary-spec-card">
                 <span className="spec-metric-label">Builder Entity</span>
-                <strong className="spec-metric-val">Shri Krishna Builders</strong>
+                <strong className="spec-metric-val">Aardhya Construction and developers</strong>
               </div>
               <div className="summary-spec-card">
                 <span className="spec-metric-label">Possession Date</span>
@@ -824,7 +824,7 @@ export default function PropertyDetails() {
                       <Phone size={14} />
                       <span>Call Now</span>
                     </a>
-                    <a href="https://wa.me/919644699206?text=Hi,%20I'm%20interested%20in%20Shri%20Krishna%20properties" target="_blank" rel="noopener noreferrer" className="btn btn-outline text-sm icon-btn whatsapp-btn">
+                    <a href="https://wa.me/919644699206?text=Hi,%20I'm%20interested%20in%20Aardhya%20Construction%20and%20developers%20properties" target="_blank" rel="noopener noreferrer" className="btn btn-outline text-sm icon-btn whatsapp-btn">
                       <Sparkles size={14} />
                       <span>WhatsApp</span>
                     </a>
@@ -1167,7 +1167,7 @@ export default function PropertyDetails() {
               </div>
               <div className="summary-grid-item">
                 <span className="summary-item-label">Builder</span>
-                <strong className="summary-item-val">Shri Krishna</strong>
+                <strong className="summary-item-val">Aardhya</strong>
               </div>
             </div>
           </div>

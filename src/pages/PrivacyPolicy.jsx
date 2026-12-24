@@ -14,7 +14,7 @@ export default function PrivacyPolicy() {
         
         <div className="policy-body">
           <p>
-            Shri Krishna Builder's & Developers is committed to protecting the privacy of our site visitors and buyers. This policy outlines how we handle data collected during your interaction with our online real estate portal.
+            Aardhya Construction and developers is committed to protecting the privacy of our site visitors and buyers. This policy outlines how we handle data collected during your interaction with our online real estate portal.
           </p>
 
           <h3>1. Data We Collect</h3>

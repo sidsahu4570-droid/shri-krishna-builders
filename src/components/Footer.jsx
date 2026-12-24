@@ -28,8 +28,8 @@ export default function Footer() {
             <Link to="/" className="navbar-logo" style={{ color: 'var(--color-white)', marginBottom: '1.25rem' }}>
               <Building className="logo-icon" />
               <div className="logo-text-wrapper">
-                <span className="logo-title">SHRI KRISHNA</span>
-                <span className="logo-subtitle">BUILDERS & DEVELOPERS</span>
+                <span className="logo-title">AARDHYA</span>
+                <span className="logo-subtitle">CONSTRUCTION & DEVELOPERS</span>
               </div>
             </Link>
             
@@ -134,7 +134,7 @@ export default function Footer() {
             {/* Google Map Preview */}
             <div className="footer-map-preview-wrapper">
               <iframe
-                title="Shri Krishna Builders Office Location"
+                title="Aardhya Construction and developers Office Location"
                 src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3678.890666014496!2d75.8753234!3d22.806509!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjLCsDQ4JzIzLjQiTiA3NcKwNTInMzEuMiJF!5e0!3m2!1sen!2sin!4v1627341234567!5m2!1sen!2sin"
                 width="100%"
                 height="100%"
@@ -150,7 +150,7 @@ export default function Footer() {
         {/* Footer bottom bar */}
         <div className="footer-bottom-bar">
           <div>
-            <span>© {new Date().getFullYear()} Shri Krishna Builder's & Developers. All Rights Reserved. RERA No: MP-RERA-P-IND-2026-9912.</span>
+            <span>© {new Date().getFullYear()} Aardhya Construction and developers. All Rights Reserved. RERA No: MP-RERA-P-IND-2026-9912.</span>
           </div>
 
           <div className="footer-social-row">

@@ -51,8 +51,8 @@ export default function Navbar({ onOpenVisitModal }) {
         <Link to="/" className="navbar-logo">
           <Building className="logo-icon" />
           <div className="logo-text-wrapper">
-            <span className="logo-title">SHRI KRISHNA</span>
-            <span className="logo-subtitle">BUILDERS & DEVELOPERS</span>
+            <span className="logo-title">AARDHYA</span>
+            <span className="logo-subtitle">CONSTRUCTION & DEVELOPERS</span>
           </div>
         </Link>
 

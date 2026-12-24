@@ -349,7 +349,7 @@ export const PropertyProvider = ({ children }) => {
       readTime: '8 min read',
       image: 'https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=800&q=80',
       summary: 'Delve into contemporary design philosophies combining double-height ceilings, wooden louvers, glass facades, and emerald landscaping for ultimate luxury.',
-      content: 'Modern luxury is no longer defined by heavy gold moldings or blocky concrete masses. Instead, today\'s elite home designs focus on spatial breathing room, raw natural materials, and blurring the line between indoor comfort and outdoor landscape.\n\n### Core Elements of Contemporary Real Estate Design:\n- **Glass Glazing**: Utilizing low-E floor-to-ceiling glass to optimize natural light while preventing heat radiation.\n- **Double-Height Ceilings**: Providing a sense of boundless vertical freedom inside the main living lounges.\n- **Biophilic Integrations**: Courtyard gardens, cascading vertical plants, and natural ventilation chimneys.\n\nAt Shri Krishna Builders, our newer projects (like Krishna Aura and Shri Nivas) incorporate these international design structures directly, giving Indore a taste of global luxury.'
+      content: 'Modern luxury is no longer defined by heavy gold moldings or blocky concrete masses. Instead, today\'s elite home designs focus on spatial breathing room, raw natural materials, and blurring the line between indoor comfort and outdoor landscape.\n\n### Core Elements of Contemporary Real Estate Design:\n- **Glass Glazing**: Utilizing low-E floor-to-ceiling glass to optimize natural light while preventing heat radiation.\n- **Double-Height Ceilings**: Providing a sense of boundless vertical freedom inside the main living lounges.\n- **Biophilic Integrations**: Courtyard gardens, cascading vertical plants, and natural ventilation chimneys.\n\nAt Aardhya Construction and developers, our newer projects (like Krishna Aura and Shri Nivas) incorporate these international design structures directly, giving Indore a taste of global luxury.'
     },
     {
       id: 'construction-materials-premium-homes',
@@ -371,7 +371,7 @@ export const PropertyProvider = ({ children }) => {
       readTime: '7 min read',
       image: 'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=800&q=80',
       summary: 'A complete interior guide to styling premium bungalows using custom lighting, matte brass accents, stone paneling, and curated furniture designs.',
-      content: 'Luxury interior styling has shifted toward organic richness. Warm earthy tones, micro-cement walls, brushed gold fixtures, and textured stone panels are current favorites among high-end interior decorators.\n\n### Design Highlights:\n- **Accent Walls**: Travertine stone slabs with concealed LED backlighting.\n- **Fixtures**: Matte brass and gunmetal faucets in kitchen and vanity areas.\n- **Lighting**: Custom chandeliers coupled with warm, smart, dimmable ambient lights.\n\nShri Krishna Builders offers custom interior design consultation services for all bungalow and villa clients to help shape their dream spaces.'
+      content: 'Luxury interior styling has shifted toward organic richness. Warm earthy tones, micro-cement walls, brushed gold fixtures, and textured stone panels are current favorites among high-end interior decorators.\n\n### Design Highlights:\n- **Accent Walls**: Travertine stone slabs with concealed LED backlighting.\n- **Fixtures**: Matte brass and gunmetal faucets in kitchen and vanity areas.\n- **Lighting**: Custom chandeliers coupled with warm, smart, dimmable ambient lights.\n\nAardhya Construction and developers offers custom interior design consultation services for all bungalow and villa clients to help shape their dream spaces.'
     },
     {
       id: 'rera-compliance-safe-buying',
@@ -382,7 +382,7 @@ export const PropertyProvider = ({ children }) => {
       readTime: '9 min read',
       image: 'https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=80',
       summary: 'Understanding RERA registration numbers, land title verifications, construction timelines, and buyer rights under MP-RERA guidelines.',
-      content: 'Buying real estate represents one of the largest financial investments in a person\'s life. Ensuring your purchase complies with RERA regulations is critical to avoiding delays and legal disputes.\n\n### Check before you sign:\n1. **RERA Number**: Always verify the RERA number on the official Madhya Pradesh RERA portal.\n2. **Clear Title**: Ensure the developer has clean, undisputed ownership of the land.\n3. **Escrow Accountability**: Verify that payments are credited to a RERA-compliant escrow account.\n\nShri Krishna Builders and Developers complies fully with MP-RERA regulations across all commercial and residential developments.'
+      content: 'Buying real estate represents one of the largest financial investments in a person\'s life. Ensuring your purchase complies with RERA regulations is critical to avoiding delays and legal disputes.\n\n### Check before you sign:\n1. **RERA Number**: Always verify the RERA number on the official Madhya Pradesh RERA portal.\n2. **Clear Title**: Ensure the developer has clean, undisputed ownership of the land.\n3. **Escrow Accountability**: Verify that payments are credited to a RERA-compliant escrow account.\n\nAardhya Construction and developers complies fully with MP-RERA regulations across all commercial and residential developments.'
     }
   ];
 
@@ -394,7 +394,7 @@ export const PropertyProvider = ({ children }) => {
       role: 'Business Owner, Indore',
       stars: 5,
       avatar: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=150&q=80',
-      feedback: 'Buying our villa at Krishna Aura was a flawless experience. The commitment to premium materials, structural integrity, and the double-height living room layout exceeded all expectations. Shri Krishna Builders are indeed creators of modern Indore landmarks.'
+      feedback: 'Buying our villa at Krishna Aura was a flawless experience. The commitment to premium materials, structural integrity, and the double-height living room layout exceeded all expectations. Aardhya Construction and developers are indeed creators of modern Indore landmarks.'
     },
     {
       id: 2,
@@ -410,7 +410,7 @@ export const PropertyProvider = ({ children }) => {
       role: 'IT Director, TCS Indore',
       stars: 5,
       avatar: 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=150&q=80',
-      feedback: 'We wanted a luxury bungalow that felt contemporary yet cozy. Shri Krishna Builders provided top-tier marble finishes, elegant wooden accents, and a customized terrace garden. Their legal team made registration paperwork absolutely painless.'
+      feedback: 'We wanted a luxury bungalow that felt contemporary yet cozy. Aardhya Construction and developers provided top-tier marble finishes, elegant wooden accents, and a customized terrace garden. Their legal team made registration paperwork absolutely painless.'
     },
     {
       id: 4,
@@ -418,14 +418,14 @@ export const PropertyProvider = ({ children }) => {
       role: 'Real Estate Investor, Indore',
       stars: 5,
       avatar: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=150&q=80',
-      feedback: 'As an investor, I look closely at development speed and registry clear titles. Shri Krishna Builders delivered my commercial plots on Bypass Road six months ahead of schedule, resulting in instant rental returns from corporate tenants.'
+      feedback: 'As an investor, I look closely at development speed and registry clear titles. Aardhya Construction and developers delivered my commercial plots on Bypass Road six months ahead of schedule, resulting in instant rental returns from corporate tenants.'
     }
   ];
 
   // 10 Detailed FAQs
   const faqs = [
     {
-      q: 'Are all projects of Shri Krishna Builders RERA approved?',
+      q: 'Are all projects of Aardhya Construction and developers RERA approved?',
       a: 'Yes, 100% of our active residential and commercial projects, including Kanak Smart City and Krishna Aura, are fully registered with the Madhya Pradesh Real Estate Regulatory Authority (MP-RERA). RERA numbers are displayed on all brochures and respective project layouts.'
     },
     {

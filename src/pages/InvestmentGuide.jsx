@@ -44,7 +44,7 @@ export default function InvestmentGuide() {
           <div className="guide-faq-lists reveal-on-scroll" style={{ display: 'flex', flexDirection: 'column', gap: '1.5rem' }}>
             <div className="card-premium" style={{ padding: '2rem' }}>
               <h3 style={{ color: 'var(--color-primary)', fontSize: '1.15rem', marginBottom: '8px' }}>RERA Registration Safety</h3>
-              <p style={{ fontSize: '0.85rem' }}>Always verify the RERA number on the MP government portal. All Shri Krishna Builder's townships (e.g., Kanak Smart City) are fully registered with visible legal project numbers.</p>
+              <p style={{ fontSize: '0.85rem' }}>Always verify the RERA number on the MP government portal. All Aardhya Construction and developers townships (e.g., Kanak Smart City) are fully registered with visible legal project numbers.</p>
             </div>
 
             <div className="card-premium" style={{ padding: '2rem' }}>

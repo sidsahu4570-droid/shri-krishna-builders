@@ -71,7 +71,7 @@ export default function Testimonials() {
           <div className="reviews-form-column">
             <div className="write-review-card glass-panel">
               <h3 className="form-card-title">Share Your Experience</h3>
-              <p className="form-card-subtitle">Are you a registered homeowner or investor with Shri Krishna Builders? Write a review below.</p>
+              <p className="form-card-subtitle">Are you a registered homeowner or investor with Aardhya Construction and developers? Write a review below.</p>
               
               {!success ? (
                 <form onSubmit={handleSubmitReview} className="review-submission-form">

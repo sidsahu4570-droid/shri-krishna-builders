@@ -14,7 +14,7 @@ export default function TermsConditions() {
 
         <div className="terms-body">
           <p>
-            Welcome to the online real estate portal of Shri Krishna Builder's & Developers. By using this website, you agree to comply with the terms and guidelines detailed below.
+            Welcome to the online real estate portal of Aardhya Construction and developers. By using this website, you agree to comply with the terms and guidelines detailed below.
           </p>
 
           <h3>1. Frontend Demonstration Limits</h3>
@@ -29,7 +29,7 @@ export default function TermsConditions() {
 
           <h3>3. Brand Trademarks</h3>
           <p>
-            The typography, design layouts, custom illustrated Indore vectors, and content copyright are owned by Shri Krishna Builder's & Developers. Unlicensed reproduction is subject to legal action under Madhya Pradesh jurisdiction.
+            The typography, design layouts, custom illustrated Indore vectors, and content copyright are owned by Aardhya Construction and developers. Unlicensed reproduction is subject to legal action under Madhya Pradesh jurisdiction.
           </p>
 
           <div style={{ marginTop: '2.5rem', textAlign: 'center' }}>
