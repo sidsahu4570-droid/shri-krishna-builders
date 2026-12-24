@@ -1,14 +1,30 @@
-import React, { useState } from 'react';
-import { Link } from 'react-router-dom';
+import React, { useState, useEffect } from 'react';
+import { Link, useSearchParams } from 'react-router-dom';
 import { useProperties } from '../context/PropertyContext';
 import { MapPin, BedDouble, Bath, Maximize2, ArrowRight, Heart } from 'lucide-react';
 
 export default function Properties() {
   const { properties } = useProperties();
-  const [selectedType, setSelectedType] = useState('All');
-  const [selectedStatus, setSelectedStatus] = useState('All');
+  const [searchParams, setSearchParams] = useSearchParams();
+  const typeParam = searchParams.get('type') || 'All';
+  const statusParam = searchParams.get('status') || 'All';
+
+  const [selectedType, setSelectedType] = useState(typeParam);
+  const [selectedStatus, setSelectedStatus] = useState(statusParam);
   const [priceRange, setPriceRange] = useState(70000000); // Max budget limit filter
   const [favorites, setFavorites] = useState({});
+
+  useEffect(() => {
+    setSelectedType(typeParam);
+    setSelectedStatus(statusParam);
+  }, [typeParam, statusParam]);
+
+  const updateFilterParams = (nextType, nextStatus) => {
+    const params = {};
+    if (nextType !== 'All') params.type = nextType;
+    if (nextStatus !== 'All') params.status = nextStatus;
+    setSearchParams(params);
+  };
 
   const toggleFavorite = (id, e) => {
     e.preventDefault();
@@ -50,7 +66,11 @@ export default function Properties() {
               <span className="filter-input-label">Property Category</span>
               <select
                 value={selectedType}
-                onChange={(e) => setSelectedType(e.target.value)}
+                onChange={(e) => {
+                  const val = e.target.value;
+                  setSelectedType(val);
+                  updateFilterParams(val, selectedStatus);
+                }}
                 className="filter-select-field"
               >
                 {propertyTypes.map((t) => (
@@ -64,7 +84,11 @@ export default function Properties() {
               <span className="filter-input-label">Construction Status</span>
               <select
                 value={selectedStatus}
-                onChange={(e) => setSelectedStatus(e.target.value)}
+                onChange={(e) => {
+                  const val = e.target.value;
+                  setSelectedStatus(val);
+                  updateFilterParams(selectedType, val);
+                }}
                 className="filter-select-field"
               >
                 <option value="All">All Statuses</option>
