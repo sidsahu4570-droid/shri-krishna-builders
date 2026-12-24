@@ -1,5 +1,5 @@
-import React, { useState } from 'react';
-import { Link } from 'react-router-dom';
+import React, { useState, useEffect } from 'react';
+import { Link, useSearchParams } from 'react-router-dom';
 import { useProperties } from '../context/PropertyContext';
 import { MapPin, Compass, Building, Layers, ArrowRight } from 'lucide-react';
 
@@ -13,7 +13,22 @@ const projectToPropertyMap = {
 
 export default function Projects() {
   const { projects } = useProperties();
-  const [filter, setFilter] = useState('All');
+  const [searchParams, setSearchParams] = useSearchParams();
+  const filterParam = searchParams.get('filter') || 'All';
+  const [filter, setFilter] = useState(filterParam);
+
+  useEffect(() => {
+    setFilter(filterParam);
+  }, [filterParam]);
+
+  const handleFilterChange = (opt) => {
+    setFilter(opt);
+    if (opt === 'All') {
+      setSearchParams({});
+    } else {
+      setSearchParams({ filter: opt });
+    }
+  };
 
   // Categorize projects for filter options
   const filterOptions = ['All', 'Township Development', 'Premium Villa Project', 'Commercial Complex', 'Residential Project'];
@@ -44,7 +59,7 @@ export default function Projects() {
               {filterOptions.map((opt) => (
                 <button
                   key={opt}
-                  onClick={() => setFilter(opt)}
+                  onClick={() => handleFilterChange(opt)}
                   className={`filter-tab-btn ${filter === opt ? 'active' : ''}`}
                 >
                   {opt === 'All' ? 'All Projects' : opt}

@@ -68,10 +68,10 @@ export default function Navbar({ onOpenVisitModal }) {
               Projects <ChevronDown size={12} />
             </span>
             <div className="dropdown-menu-panel">
-              <Link to="/projects" className="dropdown-item-link">Residential Sector</Link>
-              <Link to="/projects" className="dropdown-item-link">Premium Villas</Link>
-              <Link to="/projects" className="dropdown-item-link">Luxury Bungalows</Link>
-              <Link to="/projects" className="dropdown-item-link">Commercial Plazas</Link>
+              <Link to="/projects?filter=Residential%20Project" className="dropdown-item-link">Residential Sector</Link>
+              <Link to="/projects?filter=Premium%20Villa%20Project" className="dropdown-item-link">Premium Villas</Link>
+              <Link to="/projects?filter=Township%20Development" className="dropdown-item-link">Township Development</Link>
+              <Link to="/projects?filter=Commercial%20Complex" className="dropdown-item-link">Commercial Plazas</Link>
             </div>
           </div>
 
