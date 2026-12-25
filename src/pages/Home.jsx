@@ -309,9 +309,12 @@ export default function Home({ onOpenVisitModal }) {
               <p className="founder-quote-text">
                 "Our philosophy is simple: we build structures that endure. Real estate is not about short-term metrics; it is a promise of space, safety, and legacy that we carry for families in Indore."
               </p>
-              <h3 className="founder-signature">G.S. Sharma</h3>
+              <h3 className="founder-signature">Rekha Sankla</h3>
               <p style={{ fontSize: '0.85rem', textTransform: 'uppercase', letterSpacing: '1px', fontWeight: '600', color: 'var(--color-secondary)' }}>
-                Founder & Chief Executive Officer
+                Chief Executive Officer (CEO)
+              </p>
+              <p style={{ fontSize: '0.82rem', marginTop: '0.5rem', color: 'var(--color-text-muted)' }}>
+                Director: <strong style={{ color: 'var(--color-primary)' }}>Ankit Sankla</strong>
               </p>
             </div>
           </div>

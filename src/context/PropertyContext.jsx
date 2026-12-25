@@ -333,7 +333,7 @@ export const PropertyProvider = ({ children }) => {
       id: 'indore-real-estate-boom',
       title: 'Indore Real Estate: Why Super Corridor and MR-12 are Premium Investment Hubs',
       category: 'Investment',
-      author: 'Krishna K. Sharma (MD)',
+      author: 'Ankit Sankla (Director)',
       date: 'July 15, 2026',
       readTime: '6 min read',
       image: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80',
