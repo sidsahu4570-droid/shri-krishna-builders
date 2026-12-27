@@ -27,6 +27,8 @@ import TermsConditions from './pages/TermsConditions';
 import NotFound from './pages/NotFound';
 import WhyChooseUs from './pages/WhyChooseUs';
 import InvestmentGuide from './pages/InvestmentGuide';
+import AdminLogin from './pages/admin/AdminLogin';
+import AdminDashboard from './pages/admin/AdminDashboard';
 
 function App() {
   const [showVisitModal, setShowVisitModal] = useState(false);
@@ -47,40 +49,49 @@ function App() {
 
       <Router>
         <ScrollToTop />
-        <div className="app-layout">
-          {/* Navbar with modal click launcher */}
-          <Navbar onOpenVisitModal={toggleVisitModal} />
-          
-          <main className="main-content-layout">
-            <Routes>
-              <Route path="/" element={<Home onOpenVisitModal={toggleVisitModal} />} />
-              <Route path="/about" element={<About />} />
-              <Route path="/projects" element={<Projects />} />
-              <Route path="/properties" element={<Properties />} />
-              <Route path="/properties/:id" element={<PropertyDetails />} />
-              <Route path="/services" element={<Services />} />
-              <Route path="/gallery" element={<Gallery />} />
-              <Route path="/blogs" element={<Blogs />} />
-              <Route path="/blogs/:id" element={<SingleBlog />} />
-              <Route path="/testimonials" element={<Testimonials />} />
-              <Route path="/faqs" element={<FAQs />} />
-              <Route path="/contact" element={<Contact />} />
-              <Route path="/why-choose-us" element={<WhyChooseUs />} />
-              <Route path="/investment-guide" element={<InvestmentGuide />} />
-              <Route path="/privacy-policy" element={<PrivacyPolicy />} />
-              <Route path="/terms-conditions" element={<TermsConditions />} />
-              <Route path="*" element={<NotFound />} />
-            </Routes>
-          </main>
-          
-          <Footer />
+        <Routes>
+          <Route path="/admin/login" element={<AdminLogin />} />
+          <Route path="/admin" element={<AdminDashboard />} />
+          <Route
+            path="*"
+            element={
+              <div className="app-layout">
+                {/* Navbar with modal click launcher */}
+                <Navbar onOpenVisitModal={toggleVisitModal} />
+                
+                <main className="main-content-layout">
+                  <Routes>
+                    <Route path="/" element={<Home onOpenVisitModal={toggleVisitModal} />} />
+                    <Route path="/about" element={<About />} />
+                    <Route path="/projects" element={<Projects />} />
+                    <Route path="/properties" element={<Properties />} />
+                    <Route path="/properties/:id" element={<PropertyDetails />} />
+                    <Route path="/services" element={<Services />} />
+                    <Route path="/gallery" element={<Gallery />} />
+                    <Route path="/blogs" element={<Blogs />} />
+                    <Route path="/blogs/:id" element={<SingleBlog />} />
+                    <Route path="/testimonials" element={<Testimonials />} />
+                    <Route path="/faqs" element={<FAQs />} />
+                    <Route path="/contact" element={<Contact />} />
+                    <Route path="/why-choose-us" element={<WhyChooseUs />} />
+                    <Route path="/investment-guide" element={<InvestmentGuide />} />
+                    <Route path="/privacy-policy" element={<PrivacyPolicy />} />
+                    <Route path="/terms-conditions" element={<TermsConditions />} />
+                    <Route path="*" element={<NotFound />} />
+                  </Routes>
+                </main>
+                
+                <Footer />
 
-          {/* Floating actions (Call, WhatsApp, Top, Visit Scheduler) */}
-          <FloatingActions 
-            showVisitModal={showVisitModal} 
-            onToggleVisitModal={toggleVisitModal} 
+                {/* Floating actions (Call, WhatsApp, Top, Visit Scheduler) */}
+                <FloatingActions 
+                  showVisitModal={showVisitModal} 
+                  onToggleVisitModal={toggleVisitModal} 
+                />
+              </div>
+            }
           />
-        </div>
+        </Routes>
       </Router>
     </PropertyProvider>
   );

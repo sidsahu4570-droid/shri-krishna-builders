@@ -1,12 +1,34 @@
-import React, { createContext, useContext } from 'react';
+import React, { createContext, useContext, useState, useEffect, useCallback } from 'react';
 
 const PropertyContext = createContext();
 
 export const useProperties = () => useContext(PropertyContext);
 
 export const PropertyProvider = ({ children }) => {
-  // 12 Premium properties
-  const properties = [
+  const [properties, setProperties] = useState([]);
+  const [loadingProperties, setLoadingProperties] = useState(true);
+
+  const refreshProperties = useCallback(async () => {
+    try {
+      setLoadingProperties(true);
+      const res = await fetch('/api/properties');
+      if (res.ok) {
+        const data = await res.json();
+        setProperties(data.properties || []);
+      }
+    } catch (err) {
+      console.error('Failed to load properties:', err);
+    } finally {
+      setLoadingProperties(false);
+    }
+  }, []);
+
+  useEffect(() => {
+    refreshProperties();
+  }, [refreshProperties]);
+
+  // Fallback reference data kept for static sections
+  const _staticProperties = [
     {
       id: 'villa-krishna-aura',
       name: 'Krishna Aura Villas',
@@ -467,7 +489,7 @@ export const PropertyProvider = ({ children }) => {
   ];
 
   return (
-    <PropertyContext.Provider value={{ properties, projects, gallery, blogs, testimonials, faqs }}>
+    <PropertyContext.Provider value={{ properties, loadingProperties, refreshProperties, projects, gallery, blogs, testimonials, faqs }}>
       {children}
     </PropertyContext.Provider>
   );

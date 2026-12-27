@@ -25,7 +25,7 @@ export default function PropertyDetails() {
   };
 
   const resolvedId = idAliasMap[id] || id;
-  const property = properties.find((p) => p.id === resolvedId);
+  const property = properties.find((p) => p.id === resolvedId || p.slug === resolvedId);
 
   // Mobile viewport tracking state
   const [isMobile, setIsMobile] = useState(false);
@@ -65,14 +65,18 @@ export default function PropertyDetails() {
   const triggerBrochureDownload = (e) => {
     if (e) e.preventDefault();
     setDownloadingBrochure(true);
+    const brochureTarget = property?.brochure_url || '/Shri-Krishna-Builders-Brochure.pdf';
+    const fileName = property?.brochure_url
+      ? `${property.slug || property.id}-brochure.pdf`
+      : 'Shri-Krishna-Builders-Brochure.pdf';
     
-    fetch('/Shri-Krishna-Builders-Brochure.pdf', { method: 'HEAD' })
+    fetch(brochureTarget, { method: 'HEAD' })
       .then((res) => {
         setDownloadingBrochure(false);
         if (res.ok) {
           const link = document.createElement('a');
-          link.href = '/Shri-Krishna-Builders-Brochure.pdf';
-          link.download = 'Shri-Krishna-Builders-Brochure.pdf';
+          link.href = brochureTarget;
+          link.download = fileName;
           document.body.appendChild(link);
           link.click();
           document.body.removeChild(link);
